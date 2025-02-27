@@ -52,7 +52,7 @@ public class BootStrapData implements CommandLineRunner {
         for(OutsourcedPart part:outsourcedParts){
             if(part.getName().equals("out test"))thePart=part;
         }
-
+*/
         System.out.println(thePart.getCompanyName());
         */
         List<OutsourcedPart> outsourcedParts=(List<OutsourcedPart>) outsourcedPartRepository.findAll();
@@ -65,7 +65,7 @@ public class BootStrapData implements CommandLineRunner {
         Product unicycle= new Product("unicycle",100.0,15);
         productRepository.save(bicycle);
         productRepository.save(unicycle);
-        */
+*/
 
         System.out.println("Started in Bootstrap");
         System.out.println("Number of Products"+productRepository.count());
