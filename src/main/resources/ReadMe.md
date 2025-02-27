@@ -15,6 +15,9 @@ mainscreen.html line 15 changed title to Flicker and Flame
 mainscreen.html line 20 changed headline to Flicker and Flame
 mainscreen.html line 22 changed parts to candle accessories
 mainscreen.html line 54 changed product to candles
+mainscreen.html Lines 18-26 Added nav bar
+css.demo added Line 1 background color 
+css.demo Line 6 - 41 added nav bar
 
 
 
@@ -22,6 +25,10 @@ mainscreen.html line 54 changed product to candles
 Note: Do not remove any elements that were included in the screen. You may add any additional elements you would like or any images, colors, and styles, although it is not required.
 
 D.  Add an “About” page to the application to describe your chosen customer’s company to web viewers and include navigation to and from the “About” page and the main screen.
+Created about.html
+about.html Lines 18 - 26 added nav bar
+about.html lines 29-32 Added About section
+Added AboutController
 
 E.  Add a sample inventory appropriate for your chosen store to the application. You should have five parts and five products in your sample inventory and should not overwrite existing data in the database.
 
