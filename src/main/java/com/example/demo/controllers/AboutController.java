@@ -9,8 +9,7 @@ import org.springframework.ui.Model;
 public class AboutController {
 
     @GetMapping("/about")
-    public String showAboutPage(Model model ) {
-        model.addAttribute("title", "About Flicker and FLame");
+    public String showAboutPage() {
         return "about";
     }
 }
