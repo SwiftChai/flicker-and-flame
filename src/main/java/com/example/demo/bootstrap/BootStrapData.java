@@ -55,21 +55,26 @@ public class BootStrapData implements CommandLineRunner {
 
         System.out.println(thePart.getCompanyName());
         */
-        List<OutsourcedPart> outsourcedParts=(List<OutsourcedPart>) outsourcedPartRepository.findAll();
-        for(OutsourcedPart part:outsourcedParts){
-            System.out.println(part.getName()+" "+part.getCompanyName());
-        }
 
         /*
         Product bicycle= new Product("bicycle",100.0,15);
         Product unicycle= new Product("unicycle",100.0,15);
         productRepository.save(bicycle);
         productRepository.save(unicycle);
-*/
-        Product bicycle= new Product("bicycle",100.0,15);
-        Product unicycle= new Product("unicycle",100.0,15);
-        productRepository.save(bicycle);
-        productRepository.save(unicycle);
+        */
+        if (productRepository.count() == 0) {
+            Product vanCandle= new Product("Vanilla Candle",100.0,15);
+            Product lavCandle= new Product("Lavender Candle",100.0,15);
+            Product cafeCandle= new Product("Cafe Candle",100.0,15);
+            Product citrusCandle= new Product("Citrus Candle",100.0,15);
+            Product mintCandle= new Product("Mint Candle",100.0,15);
+            productRepository.save(vanCandle);
+            productRepository.save(lavCandle);
+            productRepository.save(cafeCandle);
+            productRepository.save(citrusCandle);
+            productRepository.save(mintCandle);
+
+        }
 
         System.out.println("Started in Bootstrap");
         System.out.println("Number of Products"+productRepository.count());
