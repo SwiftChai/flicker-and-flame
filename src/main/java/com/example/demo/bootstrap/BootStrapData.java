@@ -47,7 +47,7 @@ public class BootStrapData implements CommandLineRunner {
         long partCount = partRepository.count();
         long productCount = productRepository.count();
 
-        if (partCount == 0 && productCount == 0) {
+        if (partRepository.count() == 0) {
             OutsourcedPart op1 = new OutsourcedPart();
             op1.setCompanyName("Amber and Ember");
             op1.setName("Candle Wick");
@@ -86,8 +86,9 @@ public class BootStrapData implements CommandLineRunner {
             ip3.setPrice(3.99);
             ip3.setId(303);
             inhousePartRepository.save(ip3);
+        }
 
-
+        if (productRepository.count() == 0) {
             Product vanCandle = new Product("Vanilla Candle", 100.0, 15);
             Product lavCandle = new Product("Lavender Candle", 100.0, 15);
             Product cafeCandle = new Product("Cafe Candle", 100.0, 15);
@@ -105,11 +106,12 @@ public class BootStrapData implements CommandLineRunner {
             System.out.println(productRepository.findAll());
             System.out.println("Number of Parts" + partRepository.count());
             System.out.println(partRepository.findAll());
+        }
 
         }
     }
 
-}
+
 //        OutsourcedPart o= new OutsourcedPart();
 //        o.setCompanyName("Western Governors University");
 //        o.setName("out test");
