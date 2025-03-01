@@ -37,7 +37,7 @@ BootStrapData.java Line 62-68 Added Outsourced part 1 Candle Wick
 BootStrapData.java Line 70-76 Added Outsourced part 2 Glass Jar
 BootStrapData.java Line 79-84 Added Inhouse part 1 Candle Warmer
 BootStrapData.java Line 86-91 Added Inhouse part 2 Wick Trimmer
- BootStrapData.java Line 94-99 Added Inhouse part 3 Tealight Holder
+BootStrapData.java Line 94-99 Added Inhouse part 3 Tealight Holder
 
 
 
@@ -47,6 +47,11 @@ F.  Add a “Buy Now” button to your product list. Your “Buy Now” button m
 •  The “Buy Now” button must be next to the buttons that update and delete products.
 • The button should decrement the inventory of that product by one. It should not affect the inventory of any of the associated parts.
 •  Display a message that indicates the success or failure of a purchase.
+mainscreen.html Line 95-98 added Buy now button
+mainscreen.html Line 94-102 placed Product buttons in div class
+demo.css Lines 66-78 Created styling for product buttons
+Controller - created BuyController
+Created mapping for parts and products
 
 G.  Modify the parts to track maximum and minimum inventory by doing the following:
 •  Add additional fields to the part entity for maximum and minimum inventory.

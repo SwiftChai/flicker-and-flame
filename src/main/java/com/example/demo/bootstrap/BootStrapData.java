@@ -37,103 +37,100 @@ public class BootStrapData implements CommandLineRunner {
     public BootStrapData(PartRepository partRepository, ProductRepository productRepository, OutsourcedPartRepository outsourcedPartRepository, InhousePartRepository inhousePartRepository) {
         this.partRepository = partRepository;
         this.productRepository = productRepository;
-        this.outsourcedPartRepository=outsourcedPartRepository;
+        this.outsourcedPartRepository = outsourcedPartRepository;
         this.inhousePartRepository = inhousePartRepository;
     }
 
     @Override
     public void run(String... args) throws Exception {
         List<InhousePart> inhouseParts = (List<InhousePart>) inhousePartRepository.findAll();
+        long partCount = partRepository.count();
+        long productCount = productRepository.count();
+
+        if (partCount == 0 && productCount == 0) {
+            OutsourcedPart op1 = new OutsourcedPart();
+            op1.setCompanyName("Amber and Ember");
+            op1.setName("Candle Wick");
+            op1.setInv(10);
+            op1.setPrice(1.99);
+            op1.setId(20l);
+            outsourcedPartRepository.save(op1);
+
+            OutsourcedPart op2 = new OutsourcedPart();
+            op2.setCompanyName("Wick & Glow");
+            op2.setName("Glass Jar");
+            op2.setInv(10);
+            op2.setPrice(4.99);
+            op2.setId(201);
+            outsourcedPartRepository.save(op2);
 
 
-//        OutsourcedPart o= new OutsourcedPart();
-//        o.setCompanyName("Western Governors University");
-//        o.setName("out test");
-//        o.setInv(5);
-//        o.setPrice(20.0);
-//        o.setId(100L);
-//        outsourcedPartRepository.save(o);
-//        OutsourcedPart thePart=null;
-//        List<OutsourcedPart> outsourcedParts=(List<OutsourcedPart>) outsourcedPartRepository.findAll();
-//        for(OutsourcedPart part:outsourcedParts){
-//            if(part.getName().equals("out test"))thePart=part;
-//        }
+            InhousePart ip1 = new InhousePart();
+            ip1.setName("Candle Warmer");
+            ip1.setInv(100);
+            ip1.setPrice(24.99);
+            ip1.setId(301);
+            inhousePartRepository.save(ip1);
 
-        OutsourcedPart op1= new OutsourcedPart();
-        op1.setCompanyName("Amber and Ember");
-        op1.setName("Candle Wick");
-        op1.setInv(10);
-        op1.setPrice(1.99);
-        op1.setId(20l);
-        outsourcedPartRepository.save(op1);
-
-        OutsourcedPart op2= new OutsourcedPart();
-        op2.setCompanyName("Wick & Glow");
-        op2.setName("Glass Jar");
-        op2.setInv(10);
-        op2.setPrice(4.99);
-        op2.setId(201);
-        outsourcedPartRepository.save(op2);
+            InhousePart ip2 = new InhousePart();
+            ip2.setName("Wick Trimmer");
+            ip2.setInv(100);
+            ip2.setPrice(2.99);
+            ip2.setId(302);
+            inhousePartRepository.save(ip2);
 
 
-        InhousePart ip1= new InhousePart();
-        ip1.setName("Candle Warmer");
-        ip1.setInv(100);
-        ip1.setPrice(24.99);
-        ip1.setId(301);
-        inhousePartRepository.save(ip1);
-
-        InhousePart ip2= new InhousePart();
-        ip2.setName("Wick Trimmer");
-        ip2.setInv(100);
-        ip2.setPrice(2.99);
-        ip2.setId(302);
-        inhousePartRepository.save(ip2);
+            InhousePart ip3 = new InhousePart();
+            ip3.setName("Tealight Holder");
+            ip3.setInv(30);
+            ip3.setPrice(3.99);
+            ip3.setId(303);
+            inhousePartRepository.save(ip3);
 
 
-        InhousePart ip3= new InhousePart();
-        ip3.setName("Tealight Holder");
-        ip3.setInv(30);
-        ip3.setPrice(3.99);
-        ip3.setId(303);
-        inhousePartRepository.save(ip3);
+            Product vanCandle = new Product("Vanilla Candle", 100.0, 15);
+            Product lavCandle = new Product("Lavender Candle", 100.0, 15);
+            Product cafeCandle = new Product("Cafe Candle", 100.0, 15);
+            Product citrusCandle = new Product("Citrus Candle", 100.0, 15);
+            Product mintCandle = new Product("Mint Candle", 100.0, 15);
+            productRepository.save(vanCandle);
+            productRepository.save(lavCandle);
+            productRepository.save(cafeCandle);
+            productRepository.save(citrusCandle);
+            productRepository.save(mintCandle);
 
 
+            System.out.println("Started in Bootstrap");
+            System.out.println("Number of Products" + productRepository.count());
+            System.out.println(productRepository.findAll());
+            System.out.println("Number of Parts" + partRepository.count());
+            System.out.println(partRepository.findAll());
 
-
-//        OutsourcedPart o= new OutsourcedPart();
-//        o.setCompanyName("Western Governors University");
-//        o.setName("out test");
-//        o.setInv(5);
-//        o.setPrice(20.0);
-//        o.setId(100L);
-//        outsourcedPartRepository.save(o);
-//        OutsourcedPart thePart=null;
-//        List<OutsourcedPart> outsourcedParts=(List<OutsourcedPart>) outsourcedPartRepository.findAll();
-//        for(OutsourcedPart part:outsourcedParts){
-//            if(part.getName().equals("out test"))thePart=part;
-//        }
-
-        Product vanCandle = new Product("Vanilla Candle", 100.0, 15);
-        Product lavCandle = new Product("Lavender Candle", 100.0, 15);
-        Product cafeCandle = new Product("Cafe Candle", 100.0, 15);
-        Product citrusCandle = new Product("Citrus Candle", 100.0, 15);
-        Product mintCandle = new Product("Mint Candle", 100.0, 15);
-        productRepository.save(vanCandle);
-        productRepository.save(lavCandle);
-        productRepository.save(cafeCandle);
-        productRepository.save(citrusCandle);
-        productRepository.save(mintCandle);
-
-
-
-
-        System.out.println("Started in Bootstrap");
-        System.out.println("Number of Products"+productRepository.count());
-        System.out.println(productRepository.findAll());
-        System.out.println("Number of Parts"+partRepository.count());
-        System.out.println(partRepository.findAll());
-
+        }
     }
-}
 
+}
+//        OutsourcedPart o= new OutsourcedPart();
+//        o.setCompanyName("Western Governors University");
+//        o.setName("out test");
+//        o.setInv(5);
+//        o.setPrice(20.0);
+//        o.setId(100L);
+//        outsourcedPartRepository.save(o);
+//        OutsourcedPart thePart=null;
+//        List<OutsourcedPart> outsourcedParts=(List<OutsourcedPart>) outsourcedPartRepository.findAll();
+//        for(OutsourcedPart part:outsourcedParts){
+//            if(part.getName().equals("out test"))thePart=part;
+//        }
+//        OutsourcedPart o= new OutsourcedPart();
+//        o.setCompanyName("Western Governors University");
+//        o.setName("out test");
+//        o.setInv(5);
+//        o.setPrice(20.0);
+//        o.setId(100L);
+//        outsourcedPartRepository.save(o);
+//        OutsourcedPart thePart=null;
+//        List<OutsourcedPart> outsourcedParts=(List<OutsourcedPart>) outsourcedPartRepository.findAll();
+//        for(OutsourcedPart part:outsourcedParts){
+//            if(part.getName().equals("out test"))thePart=part;
+//        }

@@ -23,7 +23,7 @@ import java.util.List;
 @Controller
 public class MainScreenControllerr {
    // private final PartRepository partRepository;
-   // private final ProductRepository productRepository;'
+   // private final ProductRepository productRepository;
 
     private PartService partService;
     private ProductService productService;
@@ -31,7 +31,7 @@ public class MainScreenControllerr {
     private List<Part> theParts;
     private List<Product> theProducts;
 
- /*   public MainScreenControllerr(PartRepository partRepository, ProductRepository productRepository) {
+ /*   public MainScreenController(PartRepository partRepository, ProductRepository productRepository) {
         this.partRepository = partRepository;
         this.productRepository = productRepository;
     }*/
