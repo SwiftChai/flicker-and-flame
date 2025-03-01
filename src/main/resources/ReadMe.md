@@ -33,6 +33,13 @@ about.html Line 14 debugged CSS not linking, removed static from directory (<lin
 Added AboutController
 
 E.  Add a sample inventory appropriate for your chosen store to the application. You should have five parts and five products in your sample inventory and should not overwrite existing data in the database.
+BootStrapData.java Line 62-68 Added Outsourced part 1 Candle Wick
+BootStrapData.java Line 70-76 Added Outsourced part 2 Glass Jar
+BootStrapData.java Line 79-84 Added Inhouse part 1 Candle Warmer
+BootStrapData.java Line 86-91 Added Inhouse part 2 Wick Trimmer
+ BootStrapData.java Line 94-99 Added Inhouse part 3 Tealight Holder
+
+
 
 Note: Make sure the sample inventory is added only when both the part and product lists are empty. When adding the sample inventory appropriate for the store, the inventory is stored in a set so duplicate items cannot be added to your products. When duplicate items are added, make a “multi-pack” part.
 
