@@ -48,11 +48,15 @@ F.  Add a “Buy Now” button to your product list. Your “Buy Now” button m
 •  The “Buy Now” button must be next to the buttons that update and delete products.
 • The button should decrement the inventory of that product by one. It should not affect the inventory of any of the associated parts.
 •  Display a message that indicates the success or failure of a purchase.
-mainscreen.html Line 95-98 added Buy now button
-mainscreen.html Line 94-102 placed Product buttons in div class
-demo.css Lines 66-78 Created styling for product buttons
-Controller - created BuyController
-Created mapping for parts and products
+
+
+Deleted buyNow Controller
+AddProductController.java Line 176-85 added buyProductController
+AddProductController.java Line 176-85 Linked to Success and Failure pages
+Created Failure.html
+Created Sucess.html
+AddProductController.java Line 176-85 added buyProductController
+AddProductController.java Line 182-87 Decrements product by 1
 
 G.  Modify the parts to track maximum and minimum inventory by doing the following:
 •  Add additional fields to the part entity for maximum and minimum inventory.
