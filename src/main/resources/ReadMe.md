@@ -64,6 +64,19 @@ G.  Modify the parts to track maximum and minimum inventory by doing the followi
 •  Add to the InhousePartForm and OutsourcedPartForm forms additional text inputs for the inventory so the user can set the maximum and minimum values.
 •  Rename the file the persistent storage is saved to.
 •  Modify the code to enforce that the inventory is between or at the minimum and maximum value.
+Mainscreen.html Line 96-97 Added minimum and maximum inventory fields
+Part.java Line 31-31 added minimum inventory field to part entity. 
+Part.java Lines 94-100  Getters and Setters for minimum inventory field
+Part.java Line 33-34 added maximum inventory field to part entity
+Part.java Lines 102-108  Getters and Setters for maximum inventory field
+application.properties line 6 Changed database name to db102Singer_13
+InhousePartForm.html Line 26-27 Added minimum inventory field
+InhousePartForm.html Line 30-21 Added maximum inventory field
+InhousePartForm.html Line 16 Added "Name" to field name
+InhousePartForm.html Line 21 Added "Inventory" to field name
+InhousePartForm.html Line 14 Added "Parts ID" to field name
+
+
 
 H.  Add validation for between or at the maximum and minimum fields. The validation must include the following:
 •  Display error messages for low inventory when adding and updating parts if the inventory is less than the minimum number of parts.
