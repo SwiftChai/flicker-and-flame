@@ -75,6 +75,8 @@ InhousePartForm.html Line 30-21 Added maximum inventory field
 InhousePartForm.html Line 16 Added "Name" to field name
 InhousePartForm.html Line 21 Added "Inventory" to field name
 InhousePartForm.html Line 14 Added "Parts ID" to field name
+InhousePartForm.html Line 35 Added Error message if user attempts to exceed max inventory
+OuthousePartForm.html Line 35 Added Error message if user attempts to exceed max inventory
 
 
 

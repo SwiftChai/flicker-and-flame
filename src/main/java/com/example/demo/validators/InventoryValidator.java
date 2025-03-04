@@ -24,22 +24,21 @@ public class InventoryValidator implements ConstraintValidator<ValidInventory, P
 
     @Override
     public void initialize(ValidInventory constraintAnnotation) {
-//        ConstraintValidator.super.initialize(constraintAnnotation);
+        /*   ConstraintValidator.super.initialize(constraintAnnotation); */
     }
 
     @Override
     public boolean isValid(Part part, ConstraintValidatorContext constraintValidatorContext) {
         // Inventory must be between min and max
         if (part.getInv() > part.getMaxInv()) {
-            constraintValidatorContext.buildConstraintViolationWithTemplate("Remove items from Inventory").addConstraintViolation();
+            constraintValidatorContext.buildConstraintViolationWithTemplate("Can not exceed maximum inventory").addConstraintViolation();
+            return false;
+       } else if (part.getInv() < part.getMinInv()) {
+            constraintValidatorContext.buildConstraintViolationWithTemplate("Can not fall below minimum inventory").addConstraintViolation();
             return false;
         }
+
         return true;
     }
-        /* still need message if user minimum
-        * This still isnt' working for max inventory
-        * add condition for min inventory
-        * outhouseparts not linking to mainscreen - fallbacks to error page
-        * */
-    }
+}
 
