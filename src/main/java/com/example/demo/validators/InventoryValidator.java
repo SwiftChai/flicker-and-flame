@@ -36,6 +36,10 @@ public class InventoryValidator implements ConstraintValidator<ValidInventory, P
         }
         return true;
     }
-        /* still need message if user minimum */
+        /* still need message if user minimum
+        * This still isnt' working for max inventory
+        * add condition for min inventory
+        * outhouseparts not linking to mainscreen - fallbacks to error page
+        * */
     }
 
