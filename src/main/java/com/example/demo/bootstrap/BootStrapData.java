@@ -51,59 +51,59 @@ public class BootStrapData implements CommandLineRunner {
             OutsourcedPart op1 = new OutsourcedPart();
             op1.setCompanyName("Amber and Ember");
             op1.setName("Candle Wick");
-            op1.setInv(25);
+            op1.setInv(50);
             op1.setPrice(1.99);
             op1.setId(20l);
-            op1.setMinInv(1);
-            op1.setMaxInv(50);
+            op1.setMinInv(5);
+            op1.setMaxInv(100);
             outsourcedPartRepository.save(op1);
 
             OutsourcedPart op2 = new OutsourcedPart();
             op2.setCompanyName("Wick & Glow");
             op2.setName("Glass Jar");
-            op2.setInv(25);
+            op2.setInv(50);
             op2.setPrice(4.99);
             op2.setId(201);
-            op2.setMinInv(1);
-            op2.setMaxInv(50);
+            op2.setMinInv(5);
+            op2.setMaxInv(100);
             outsourcedPartRepository.save(op2);
 
 
             InhousePart ip1 = new InhousePart();
             ip1.setName("Candle Warmer");
-            ip1.setInv(25);
+            ip1.setInv(59);
             ip1.setPrice(24.99);
             ip1.setId(301);
-            ip1.setMinInv(1);
-            ip1.setMaxInv(50);
+            ip1.setMinInv(5);
+            ip1.setMaxInv(100);
             inhousePartRepository.save(ip1);
 
             InhousePart ip2 = new InhousePart();
             ip2.setName("Wick Trimmer");
-            ip2.setInv(25);
+            ip2.setInv(50);
             ip2.setPrice(2.99);
             ip2.setId(302);
-            ip2.setMinInv(1);
-            ip2.setMaxInv(50);
+            ip2.setMinInv(5);
+            ip2.setMaxInv(100);
             inhousePartRepository.save(ip2);
 
 
             InhousePart ip3 = new InhousePart();
             ip3.setName("Tealight Holder");
-            ip3.setInv(30);
+            ip3.setInv(50);
             ip3.setPrice(3.99);
             ip3.setId(303);
-            ip3.setMinInv(1);
-            ip3.setMaxInv(50);
+            ip3.setMinInv(5);
+            ip3.setMaxInv(100);
             inhousePartRepository.save(ip3);
         }
 
         if (productRepository.count() == 0) {
-            Product vanCandle = new Product("Vanilla Candle", 100.0, 15);
-            Product lavCandle = new Product("Lavender Candle", 100.0, 15);
-            Product cafeCandle = new Product("Cafe Candle", 100.0, 15);
-            Product citrusCandle = new Product("Citrus Candle", 100.0, 15);
-            Product mintCandle = new Product("Mint Candle", 100.0, 15);
+            Product vanCandle = new Product("Vanilla Candle", 100.00, 100);
+            Product lavCandle = new Product("Lavender Candle", 100.00, 100);
+            Product cafeCandle = new Product("Cafe Candle", 100.00, 100);
+            Product citrusCandle = new Product("Citrus Candle", 100.00, 100);
+            Product mintCandle = new Product("Mint Candle", 100.00, 100);
             productRepository.save(vanCandle);
             productRepository.save(lavCandle);
             productRepository.save(cafeCandle);

@@ -84,6 +84,8 @@ H.  Add validation for between or at the maximum and minimum fields. The validat
 •  Display error messages for low inventory when adding and updating parts if the inventory is less than the minimum number of parts.
 •  Display error messages for low inventory when adding and updating products lowers the part inventory below the minimum.
 •  Display error messages when adding and updating parts if the inventory is greater than the maximum.
+EnufPartsValidator.Java Line 36-39 Added additional constraints to prevent Product selection from allowing Parts to fall below minimum
+
 
 I.  Add at least two unit tests for the maximum and minimum fields to the PartTest class in the test package.
 
