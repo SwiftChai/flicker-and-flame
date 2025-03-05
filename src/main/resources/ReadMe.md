@@ -88,6 +88,8 @@ EnufPartsValidator.Java Line 36-39 Added additional constraints to prevent Produ
 
 
 I.  Add at least two unit tests for the maximum and minimum fields to the PartTest class in the test package.
+PartsTest.java Lines 154-159 Created test to check that maxInv is correctly called and returned
+PartsTest.java Lines 163-169 Created test to check that minInv is correctly called and returned
 
 J.  Remove the class files for any unused validators in order to clean your code.
 

@@ -151,6 +151,24 @@ class PartTest {
     }
 
     @Test
+    void getMaxInv() {
+        int maxInv=100;
+        partIn.setMaxInv(maxInv);
+        assertEquals(maxInv,partIn.getMaxInv());
+        partOut.setMaxInv(maxInv);
+        assertEquals(maxInv,partOut.getMaxInv());
+    }
+
+    @Test
+    void getMinInv() {
+        int minInv=5;
+        partIn.setMinInv(minInv);
+        assertEquals(minInv,partIn.getMinInv());
+        partOut.setMinInv(minInv);
+        assertEquals(minInv,partOut.getMinInv());
+    }
+
+    @Test
     void testHashCode() {
         partIn.setId(1l);
         partOut.setId(1l);
