@@ -7,8 +7,19 @@
     <title>Part Form</title>
 
 <!--    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />-->
+    <link rel="stylesheet" href="/css/demo.css">
 </head>
 <body>
+<nav>
+    <div class="nav-container">
+        <h1>Flicker and Flame</h1>
+        <ul>
+            <li><a th:href="@{/mainscreen}">Home</a></li>
+            <li><a th:href="@{/about}">About</a></li>
+        </ul>
+    </div>
+</nav>
+
 <h1>Product Detail</h1>
 <form action="#" th:action="@{/showFormAddProduct}" th:object="${product}" method="POST"}>
     <!-- Add hidden form field to handle update -->

@@ -13,6 +13,7 @@
 
 body {
     background-color:#f7f4ef;
+    font-family: TaylorSwiftHandwriting;
 
 }
 /* Nav bar
@@ -31,6 +32,10 @@ nav {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 20px;
+}
+
+.nav-container h1 {
+    color: #f7f4ef;
 }
 
 ul {
@@ -58,10 +63,11 @@ a:hover {
     color: #9d714e;
 }
 
-h1 {
+body h1 {
     text-align: center;
     margin-top: 20px;
-    color: #f7f4ef;
+    color: #6C1212;
+    font-family: TaylorSwiftHandwriting;
 }
 
 /* About page
@@ -86,11 +92,11 @@ h1 {
 .btn-primary {
     display: inline-block;
     padding: 8px 12px;
-    font-size: 14px;
+    font-size: 18px;
     text-align: center;
     border-radius: 5px;
     border-color: #6C1212;
-    font-family: Farah;
+    font-family: TaylorSwiftHandwriting;
     color: #f7f4ef;
     background-color: #e4a86a;
 }
@@ -98,3 +104,4 @@ h1 {
 .btn-primary:hover {
     color: #f7f4ef;
 }
+

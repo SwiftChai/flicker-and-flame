@@ -11,7 +11,9 @@ C.  Customize the HTML user interface for your customer’s application. The use
     mainscreen.html Line 14 debugged CSS not linking, removed static from directory (<link rel="stylesheet" href="/css/demo.css">)
     css.demo added Line 1 background color 
     css.demo Line 6 - 41 added nav bar
-
+    outsourcedParForm.html Line 7 Added CSS styling Line added 10-18 navigation bar
+    InHouseParForm.html Line 8 Added CSS styling Line added 11-19 navigation bar
+    ProductForm.html Line 10 Added CSS styling Line added 13-21 navigation bar
 
 D.  Add an “About” page to the application to describe your chosen customer’s company to web viewers and include navigation to and from the “About” page and the main screen.
     Created about.html

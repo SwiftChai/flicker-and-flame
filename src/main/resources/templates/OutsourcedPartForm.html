@@ -4,8 +4,18 @@
     <meta charset="UTF-8">
     <title>Part Form</title>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link href="/css/demo.css" rel="stylesheet">
 </head>
 <body>
+<nav>
+    <div class="nav-container">
+        <h1>Flicker and Flame</h1>
+        <ul>
+            <li><a th:href="@{/mainscreen}">Home</a></li>
+            <li><a th:href="@{/about}">About</a></li>
+        </ul>
+    </div>
+</nav>
 <h1>Outsourced Part Detail</h1>
 
 <form action="#" th:action="@{/showFormAddOutPart}" th:object="${outsourcedpart}" method="POST">
